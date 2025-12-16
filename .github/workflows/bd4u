@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>For My Baby♥️</title>
+
+  <style>
+
+    body {
+
+      margin: 0;
+
+      padding: 0;
+
+      font-family: "Poppins", sans-serif;
+
+      color: white;
+
+      background: black;
+
+      overflow: hidden;
+
+      text-align: center;
+
+    }
+
+
+    /* Starry background */
+
+    .stars {
+
+      width: 100%;
+
+      height: 100vh;
+
+      background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+
+      overflow: hidden;
+
+      position: relative;
+
+    }
+
+
+    .stars::after {
+
+      content: '';
+
+      position: absolute;
+
+      top: 0;
+
+      left: 0;
+
+      width: 100%;
+
+      height: 100%;
+
+      background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+
+      opacity: 0.7;
+
+      z-index: 0;
+
+    }
+
+
+    .content {
+
+      position: relative;
+
+      z-index: 2;
+
+      padding: 50px;
+
+      max-width: 800px;
+
+      margin: 0 auto;
+
+    }
+
+
+    h1 {
+
+      font-size: 3em;
+
+      color: #ff6bcb;
+
+      margin-bottom: 0.3em;
+
+    }
+
+
+    p {
+
+      font-size: 1.2em;
+
+      line-height: 1.7em;
+
+      color: #f2f2f2;
+
+      margin-top: 20px;
+
+    }
+
+
+    .flowers {
+
+      font-size: 2em;
+
+      margin: 20px 0;
+
+    }
+
+
+    audio {
+
+      margin-top: 30px;
+
+    }
+
+
+    .hearts {
+
+      font-size: 2.5em;
+
+      animation: float 3s infinite ease-in-out;
+
+    }
+
+
+    @keyframes float {
+
+      0% { transform: translateY(0); }
+
+      50% { transform: translateY(-10px); }
+
+      100% { transform: translateY(0); }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="stars">
+
+    <div class="content">
+
+      <h1>For My Baby♥️</h1>
+
+      <div class="hearts">💖💞💓💗💘💝</div>
+
+      <div class="flowers">🌼🌸⚘️🌺🌹🌹</div>
+
+
+      <p>
+
+        Happy birthdayyy my love. You're the best thing that has happened to me and I'm really really glad that I met you. 
+
+        May God always be with you, guiding you, protecting you and granting you wisdom. 
+
+        I'm sorry I couldn't be with you today but I'll make it up to you😜.<br><br>
+
+
+        I love you sooo sooo much and I can't wait to spend the rest of my life with you as I celebrate you, every year, forever. 
+
+        You're worth everything that you've achieved. I need you to know that I will always love you.<br><br>
+
+
+        Okayyy I'll tell you this secret (I didn't make the website because I don't know how to😭).  
+
+        But anyways, I love you soo much. Happy birthday my baby, my rasta, future husband and soo much more...🤭🤭🤭
+
+      </p>
+
+
+      <audio controls autoplay loop>
+
+        <source src="https://example.com/raindance.mp3" type="audio/mpeg">
+
+        Your browser does not support the audio element.
+
+      </audio>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
+
+name: CI
+
+# Controls when the workflow will run
+on:
+  # Triggers the workflow on push or pull request events but only for the "main" branch
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+jobs:
+  # This workflow contains a single job called "build"
+  build:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v4
+
+      # Runs a single command using the runners shell
+      - name: Run a one-line script
+        run: echo Hello, world!
+
+      # Runs a set of commands using the runners shell
+      - name: Run a multi-line script
+        run: |
+          echo Add other actions to build,
+          echo test, and deploy your project.
